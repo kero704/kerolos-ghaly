@@ -10,16 +10,15 @@ A growing portfolio repository containing the personal portfolio website and pra
 
 ## Web Development projects
 1. Kerolos Ghaly Personal Portfolio
-2. Personal Portfolio Starter
-3. Task Manager
-4. Calculator
-5. Quiz App
-6. Expense Tracker
-7. Weather Dashboard (Open-Meteo API)
-8. Markdown Previewer
-9. Password Strength Checker
-10. Product Landing Page
-11. GitHub Profile Finder (GitHub API)
+2. Task Manager
+3. Calculator
+4. Quiz App
+5. Expense Tracker
+6. Weather Dashboard (Open-Meteo API)
+7. Markdown Previewer
+8. Password Strength Checker
+9. Product Landing Page
+10. GitHub Profile Finder (GitHub API)
 
 ## Python projects
 1. Number Guessing Game
